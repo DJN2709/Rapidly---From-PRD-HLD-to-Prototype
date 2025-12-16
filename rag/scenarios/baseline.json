@@ -1,0 +1,110 @@
+{
+  "scenarioId": "baseline",
+  "entities": [
+    {
+      "id": "ent-001",
+      "name": "Universal Music Group",
+      "owner": "John Smith",
+      "status": "active",
+      "type": "Label",
+      "contracts": 42,
+      "revenue": 8773447.19
+    },
+    {
+      "id": "ent-002",
+      "name": "Sony BMG Music",
+      "owner": "Sarah Chen",
+      "status": "active",
+      "type": "Label",
+      "contracts": 38,
+      "revenue": 7521043.55
+    },
+    {
+      "id": "ent-003",
+      "name": "Warner Music",
+      "owner": "Mike Johnson",
+      "status": "active",
+      "type": "Label",
+      "contracts": 35,
+      "revenue": 6890234.21
+    },
+    {
+      "id": "ent-004",
+      "name": "The Orchard",
+      "owner": "Emma Wilson",
+      "status": "pending",
+      "type": "Distributor",
+      "contracts": 12,
+      "revenue": 2341567.89
+    }
+  ],
+  "contracts": [
+    {
+      "id": "cnt-001",
+      "name": "GMR - SR ver. CL - 2025-10",
+      "version": "Dashing Dingo",
+      "licensor": "Universal Music Group",
+      "status": "active",
+      "effectiveDate": "2025-01-01",
+      "value": 1500000
+    },
+    {
+      "id": "cnt-002",
+      "name": "Sony BMG Entertainment 2025",
+      "version": "Dynamic Mosquito",
+      "licensor": "Sony BMG Music",
+      "status": "active",
+      "effectiveDate": "2025-01-15",
+      "value": 1250000
+    },
+    {
+      "id": "cnt-003",
+      "name": "Warner Music 2025",
+      "version": "Plucky Termite",
+      "licensor": "Warner Music",
+      "status": "pending",
+      "effectiveDate": "2025-02-01",
+      "value": 980000
+    }
+  ],
+  "calculations": [
+    {
+      "id": "calc-001",
+      "status": "completed",
+      "purpose": "Production",
+      "period": "Oct 2025",
+      "markets": "All",
+      "licensors": "All",
+      "createdBy": "system",
+      "createdAt": "2025-11-12T08:00:00Z",
+      "runtime": "22.5s",
+      "results": 1243
+    },
+    {
+      "id": "calc-002",
+      "status": "running",
+      "purpose": "Experiment",
+      "period": "Nov 2025",
+      "markets": "US, EU",
+      "licensors": "Selected",
+      "createdBy": "john.doe",
+      "createdAt": "2025-11-13T10:15:00Z",
+      "runtime": null,
+      "results": null
+    }
+  ],
+  "metrics": {
+    "totalRevenue": 25526292.84,
+    "activeArtists": 1847,
+    "activeContracts": 247,
+    "calculationsComplete": 1243,
+    "pendingTasks": 14,
+    "averageCalculationTime": "18.3s"
+  },
+  "user": {
+    "name": "Dejan K",
+    "role": "Admin",
+    "region": "Global"
+  }
+}
+

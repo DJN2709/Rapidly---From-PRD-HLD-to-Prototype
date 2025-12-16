@@ -1,0 +1,30 @@
+{
+  "default": "baseline.json",
+  "scenarios": [
+    {
+      "id": "baseline",
+      "file": "baseline.json",
+      "label": "Baseline",
+      "description": "Standard production dataset"
+    },
+    {
+      "id": "high_volume",
+      "file": "high_volume.json",
+      "label": "High Volume",
+      "description": "Stress test with large datasets"
+    },
+    {
+      "id": "empty",
+      "file": "empty.json",
+      "label": "Empty State",
+      "description": "Zero or minimal data"
+    },
+    {
+      "id": "region_eu",
+      "file": "region_eu.json",
+      "label": "EU Region",
+      "description": "European market data"
+    }
+  ]
+}
+

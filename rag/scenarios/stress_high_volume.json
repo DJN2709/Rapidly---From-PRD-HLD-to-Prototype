@@ -1,0 +1,21 @@
+{
+  "scenarioId": "high_volume",
+  "entities": [],
+  "contracts": [],
+  "calculations": [],
+  "metrics": {
+    "totalRevenue": 892456783.12,
+    "activeArtists": 45892,
+    "activeContracts": 8234,
+    "calculationsComplete": 98234,
+    "pendingTasks": 1523,
+    "averageCalculationTime": "124.8s"
+  },
+  "user": {
+    "name": "Dejan K",
+    "role": "Admin",
+    "region": "Global"
+  },
+  "_note": "High volume scenario with 5000+ entities, 8000+ contracts. Arrays truncated for file size."
+}
+

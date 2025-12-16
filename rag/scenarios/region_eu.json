@@ -1,0 +1,62 @@
+{
+  "scenarioId": "region_eu",
+  "entities": [
+    {
+      "id": "ent-eu-001",
+      "name": "Universal Music Germany",
+      "owner": "Klaus Schmidt",
+      "status": "active",
+      "type": "Label",
+      "contracts": 28,
+      "revenue": 5234567.89
+    },
+    {
+      "id": "ent-eu-002",
+      "name": "Sony Music France",
+      "owner": "Marie Dubois",
+      "status": "active",
+      "type": "Label",
+      "contracts": 22,
+      "revenue": 4567890.12
+    }
+  ],
+  "contracts": [
+    {
+      "id": "cnt-eu-001",
+      "name": "UMG Germany Standard 2025",
+      "version": "Berlin Edition",
+      "licensor": "Universal Music Germany",
+      "status": "active",
+      "effectiveDate": "2025-01-01",
+      "value": 850000
+    }
+  ],
+  "calculations": [
+    {
+      "id": "calc-eu-001",
+      "status": "completed",
+      "purpose": "Production",
+      "period": "Oct 2025",
+      "markets": "DE, FR, UK",
+      "licensors": "EU Only",
+      "createdBy": "eu-system",
+      "createdAt": "2025-11-12T09:00:00Z",
+      "runtime": "15.2s",
+      "results": 428
+    }
+  ],
+  "metrics": {
+    "totalRevenue": 9802457.01,
+    "activeArtists": 623,
+    "activeContracts": 85,
+    "calculationsComplete": 428,
+    "pendingTasks": 8,
+    "averageCalculationTime": "12.1s"
+  },
+  "user": {
+    "name": "Dejan K",
+    "role": "Admin",
+    "region": "EU"
+  }
+}
+
